@@ -1,0 +1,554 @@
+/* ==========================================================================
+   SUY HOMEPAGE - PREMIUM REDESIGN LAYER
+   Loaded after styles.css; scoped to body.home-page so other pages
+   keep using the base design system untouched.
+   ========================================================================== */
+
+/* --------------------------------------------------------------
+ * 1. HEADER OVER DARK HERO
+ * Transparent glass header at top of page, reverts to the default
+ * white header once .scrolled is applied by script.js.
+ * -------------------------------------------------------------- */
+.home-page .site-header:not(.scrolled) {
+  background-color: rgba(8, 17, 32, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.home-page .site-header:not(.scrolled) .logo-text {
+  background: linear-gradient(135deg, #2dd4bf 0%, #60a5fa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.home-page .site-header:not(.scrolled) .hamburger-bar {
+  background-color: #ffffff;
+}
+
+@media (min-width: 769px) {
+  .home-page .site-header:not(.scrolled) .nav-link {
+    color: rgba(255, 255, 255, 0.82);
+  }
+  .home-page .site-header:not(.scrolled) .nav-link:hover,
+  .home-page .site-header:not(.scrolled) .nav-link.active {
+    color: #ffffff;
+  }
+}
+
+/* --------------------------------------------------------------
+ * 2. HERO - DARK GRADIENT WITH GLOWS & GRID
+ * -------------------------------------------------------------- */
+.home-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 168px 0 96px;
+  background-color: #081120;
+  background-image:
+    radial-gradient(ellipse 60% 50% at 12% 0%, rgba(11, 161, 168, 0.22) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 45% at 92% 18%, rgba(59, 130, 246, 0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 45% 40% at 65% 100%, rgba(255, 90, 67, 0.10) 0%, transparent 60%);
+  color: #cbd5e1;
+}
+
+/* Subtle blueprint grid overlay */
+.home-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 90% 80% at 50% 0%, black 35%, transparent 100%);
+  mask-image: radial-gradient(ellipse 90% 80% at 50% 0%, black 35%, transparent 100%);
+  pointer-events: none;
+}
+
+.home-hero .hero-grid {
+  position: relative;
+  z-index: 1;
+}
+
+/* Eyebrow badge */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px;
+  margin-bottom: 24px;
+  border-radius: var(--border-radius-full);
+  border: 1px solid rgba(45, 212, 191, 0.35);
+  background: rgba(11, 161, 168, 0.12);
+  color: #5eead4;
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+.hero-badge .badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #2dd4bf;
+  box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.6);
+  animation: badge-pulse 2.2s infinite;
+}
+
+@keyframes badge-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.55); }
+  70%  { box-shadow: 0 0 0 8px rgba(45, 212, 191, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0); }
+}
+
+.home-hero .hero-title {
+  color: #ffffff;
+  font-size: 56px;
+  letter-spacing: -1.8px;
+}
+
+.hero-title .gradient-text {
+  background: linear-gradient(120deg, #2dd4bf 10%, #60a5fa 55%, #818cf8 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.home-hero .hero-subtitle {
+  color: #94a3b8;
+  max-width: 540px;
+}
+
+.home-hero .btn-secondary {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #e2e8f0;
+}
+
+.home-hero .btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.32);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Hero stats row */
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+  margin-bottom: 40px;
+}
+
+.hero-stat .stat-number {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #ffffff;
+}
+
+.hero-stat .stat-number em {
+  font-style: normal;
+  color: #2dd4bf;
+}
+
+.hero-stat .stat-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #64748b;
+}
+
+/* Trust bar on dark */
+.home-hero .hero-trust {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.home-hero .trust-title {
+  color: #64748b;
+}
+
+.home-hero .logo-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.home-hero .logo-cloud-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--border-radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  color: #94a3b8;
+  font-family: var(--font-heading);
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: var(--transition-fast);
+}
+
+.home-hero .logo-cloud-item:hover {
+  border-color: rgba(45, 212, 191, 0.45);
+  color: #e2e8f0;
+}
+
+/* --------------------------------------------------------------
+ * 3. HERO FUNNEL CARD - GLASSMORPHISM
+ * -------------------------------------------------------------- */
+.home-hero .hero-image-container {
+  position: relative;
+}
+
+/* Glow behind the card */
+.home-hero .hero-image-container::before {
+  content: "";
+  position: absolute;
+  inset: -10% -6%;
+  background: radial-gradient(ellipse 60% 55% at 50% 50%, rgba(11, 161, 168, 0.22), transparent 70%);
+  filter: blur(8px);
+  pointer-events: none;
+}
+
+.home-hero .funnel-container {
+  position: relative;
+  background: rgba(15, 27, 45, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.55);
+}
+
+.funnel-heading {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.funnel-caption {
+  font-size: 12px;
+  margin-bottom: 22px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+/* Keep stage labels on one line; they overflow the narrow leaking
+   bars onto the dark glass card where white text stays readable. */
+.home-hero .funnel-stage {
+  overflow: visible;
+}
+
+.home-hero .stage-label {
+  white-space: nowrap;
+}
+
+.home-hero .funnel-tab {
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #cbd5e1;
+}
+
+.home-hero .funnel-tab.active {
+  background-color: var(--color-teal);
+  border-color: var(--color-teal);
+  color: #ffffff;
+  box-shadow: 0 4px 16px rgba(11, 161, 168, 0.45);
+}
+
+/* --------------------------------------------------------------
+ * 4. SHARED SECTION POLISH (homepage only)
+ * -------------------------------------------------------------- */
+.home-page .section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: var(--border-radius-full);
+  background: var(--color-teal-light);
+  color: var(--color-teal-hover);
+  border: 1px solid rgba(11, 161, 168, 0.22);
+}
+
+/* Problem cards: gradient icon chips + lift */
+.home-page .problem-card {
+  transition: var(--transition-normal);
+  border: 1px solid var(--color-border);
+}
+
+.home-page .problem-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: rgba(11, 161, 168, 0.35);
+}
+
+.home-page .problem-icon-box {
+  background: linear-gradient(135deg, var(--color-teal) 0%, #2563eb 100%);
+  color: #ffffff;
+  box-shadow: 0 8px 18px -6px rgba(11, 161, 168, 0.5);
+}
+
+/* Service & industry cards: smooth lift */
+.home-page .service-card,
+.home-page .industry-card {
+  transition: var(--transition-normal);
+}
+
+.home-page .service-card:hover,
+.home-page .industry-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* Methodology numbered chips */
+.method-step-num {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: var(--color-teal-light);
+  color: var(--color-teal-hover);
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.method-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.method-item + .method-item {
+  margin-top: 16px;
+}
+
+.method-item h4 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.method-item p {
+  font-size: 13.5px;
+  color: var(--color-text-muted);
+}
+
+.method-image {
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-premium);
+  width: 100%;
+  border: 1px solid var(--color-border);
+}
+
+.method-section {
+  padding: 88px 0;
+  background:
+    radial-gradient(ellipse 50% 60% at 0% 50%, rgba(230, 246, 247, 0.7) 0%, transparent 70%),
+    var(--color-white);
+  border-top: 1px solid var(--color-border);
+}
+
+/* --------------------------------------------------------------
+ * 5. RESULTS STATS BAND
+ * -------------------------------------------------------------- */
+.stats-band {
+  background:
+    radial-gradient(ellipse 55% 80% at 85% 20%, rgba(59, 130, 246, 0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 45% 70% at 10% 80%, rgba(11, 161, 168, 0.2) 0%, transparent 60%),
+    #0b1c2e;
+  padding: 56px 0;
+}
+
+.stats-band-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  text-align: center;
+}
+
+.band-stat .stat-number {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: #ffffff;
+}
+
+.band-stat .stat-number em {
+  font-style: normal;
+  background: linear-gradient(120deg, #2dd4bf, #60a5fa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.band-stat .stat-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #94a3b8;
+}
+
+/* --------------------------------------------------------------
+ * 6. TESTIMONIALS
+ * -------------------------------------------------------------- */
+.testimonials-section {
+  padding: 88px 0;
+  background-color: var(--color-bg-light);
+  border-top: 1px solid var(--color-border);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.testimonial-card {
+  position: relative;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: var(--transition-normal);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.testimonial-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 3px;
+  border-radius: 0 0 4px 4px;
+  background: linear-gradient(90deg, var(--color-teal), #60a5fa);
+}
+
+.testimonial-stars {
+  display: flex;
+  gap: 3px;
+  color: var(--color-yellow);
+}
+
+.testimonial-quote {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--color-text-main);
+  flex-grow: 1;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.testimonial-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.avatar-teal  { background: linear-gradient(135deg, #0ba1a8, #0e7490); }
+.avatar-blue  { background: linear-gradient(135deg, #3b82f6, #6366f1); }
+.avatar-coral { background: linear-gradient(135deg, #ff5a43, #f59e0b); }
+
+.testimonial-name {
+  font-family: var(--font-heading);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.testimonial-role {
+  font-size: 12.5px;
+  color: var(--color-text-muted);
+}
+
+/* --------------------------------------------------------------
+ * 7. PRICING & CTA POLISH
+ * -------------------------------------------------------------- */
+.home-page .pricing-card {
+  transition: var(--transition-normal);
+}
+
+.home-page .pricing-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.home-page .cta-container {
+  background:
+    radial-gradient(ellipse 60% 90% at 85% 15%, rgba(11, 161, 168, 0.35) 0%, transparent 60%),
+    radial-gradient(ellipse 45% 80% at 8% 90%, rgba(59, 130, 246, 0.28) 0%, transparent 60%),
+    #0b1c2e;
+}
+
+/* --------------------------------------------------------------
+ * 8. RESPONSIVE
+ * -------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .home-hero .hero-title {
+    font-size: 44px;
+  }
+  .stats-band-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-hero {
+    padding: 130px 0 72px;
+  }
+  .home-hero .hero-title {
+    font-size: 36px;
+    letter-spacing: -1px;
+  }
+  .hero-stats {
+    gap: 12px 28px;
+  }
+  .hero-stat .stat-number {
+    font-size: 24px;
+  }
+  .band-stat .stat-number {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-band-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Lead Leakage Audit - SUY Lead Systems</title>
+  <meta name="description" content="Send us your website, ads, or WhatsApp flow. We'll show you exactly where leads are leaking out of your funnel.">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="site-header" id="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo" id="header-logo">
+        <span class="logo-text">SUY</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link" aria-expanded="false">Services <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <ul class="dropdown-menu">
+              <li><a href="ppc.html">PPC Management</a></li>
+              <li><a href="getspeed.html">GetSpeed (Page Speed)</a></li>
+              <li><a href="bots.html">Business Bots (WhatsApp)</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link active">Free Audit</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-talk">Get Free Audit</a>
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <header class="page-header">
+      <div class="container text-center">
+        <h1 class="page-title">Get a Free Lead Leakage Audit</h1>
+        <p class="page-subtitle" style="margin-left:auto; margin-right:auto;">Send us your website, current ad settings, or WhatsApp flow. We'll analyze your system and record a **3-minute screen review video** showing you exactly where you're wasting ad budget.</p>
+      </div>
+    </header>
+
+    <!-- CONTENT FORM -->
+    <section class="container" style="margin-bottom: 80px;">
+      <div class="audit-form-card">
+        
+        <form id="audit-request-form">
+          <div class="form-group-row">
+            <div class="form-field">
+              <label for="audit-name">Your Name *</label>
+              <input type="text" id="audit-name" required class="form-input" placeholder="e.g. John Doe">
+            </div>
+            <div class="form-field">
+              <label for="audit-email">Email Address *</label>
+              <input type="email" id="audit-email" required class="form-input" placeholder="e.g. john@business.com">
+            </div>
+          </div>
+
+          <div class="form-group-row">
+            <div class="form-field">
+              <label for="audit-phone">Phone / WhatsApp Number *</label>
+              <input type="tel" id="audit-phone" required class="form-input" placeholder="e.g. +1 555-0199">
+            </div>
+            <div class="form-field">
+              <label for="audit-url">Website URL *</label>
+              <input type="url" id="audit-url" required class="form-input" placeholder="e.g. https://mybusiness.com">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="audit-spend">Current Monthly Ad Spend *</label>
+            <select id="audit-spend" required class="form-select">
+              <option value="" disabled selected>Select an estimate...</option>
+              <option value="under-1k">Under $1,000 / month</option>
+              <option value="1k-3k">$1,000 - $3,000 / month</option>
+              <option value="3k-10k">$3,000 - $10,000 / month</option>
+              <option value="over-10k">Over $10,000 / month</option>
+              <option value="not-running">Not running ads yet</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label>Where do you suspect your leads are leaking? (Select all that apply)</label>
+            <div class="form-checkbox-group">
+              <label class="form-checkbox-label">
+                <input type="checkbox" class="form-checkbox-input" value="speed">
+                <span>Slow landing page loading speeds on mobile devices.</span>
+              </label>
+              <label class="form-checkbox-label">
+                <input type="checkbox" class="form-checkbox-input" value="clicks">
+                <span>Spending budget but getting low-quality leads/clicks.</span>
+              </label>
+              <label class="form-checkbox-label">
+                <input type="checkbox" class="form-checkbox-input" value="whatsapp-delay">
+                <span>Late response times to incoming WhatsApp messages.</span>
+              </label>
+              <label class="form-checkbox-label">
+                <input type="checkbox" class="form-checkbox-input" value="tracking">
+                <span>Dashboard conversion stats don't match real phone calls/chats.</span>
+              </label>
+              <label class="form-checkbox-label">
+                <input type="checkbox" class="form-checkbox-input" value="manual-overhead">
+                <span>Staff spends hours manually answering basic questions on WhatsApp.</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="audit-notes">Additional Notes / Competitors / Ad Links</label>
+            <textarea id="audit-notes" rows="4" class="form-textarea" placeholder="Paste links to your ads, or tell us a bit about your current customer acquisition flow..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-form-submit">Request My Lead Leakage Audit</button>
+        </form>
+
+        <!-- Success Message -->
+        <div class="form-success-message" id="audit-success">
+          <div class="success-icon-box">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3 class="success-title">Audit Request Received!</h3>
+          <p class="success-text">Thanks for sending your details. We will analyze your site loading times, keyword intent, and follow-up flows, and record a **3-minute screen review video** showing you exactly where you can improve. Expect it in your inbox within 24 hours.</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <!-- Footer Info -->
+      <div class="footer-info-col">
+        <a href="index.html" class="logo footer-logo">
+          <span class="logo-text">SUY</span>
+        </a>
+        <p class="footer-desc">Practical lead system cleanup for small businesses.</p>
+      </div>
+
+      <!-- Services Links -->
+      <div class="footer-links-col">
+        <h4 class="footer-col-title">Services</h4>
+        <ul class="footer-links">
+          <li><a href="ppc.html">PPC Management</a></li>
+          <li><a href="getspeed.html">GetSpeed Landing Pages</a></li>
+          <li><a href="bots.html">Business Bots (WhatsApp)</a></li>
+        </ul>
+      </div>
+
+      <!-- Company Links -->
+      <div class="footer-links-col">
+        <h4 class="footer-col-title">Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Request Audit</a></li>
+        </ul>
+      </div>
+
+      <!-- Empty column -->
+      <div class="footer-links-col"></div>
+
+      <!-- Contact direct -->
+      <div class="footer-subscribe-col">
+        <h4 class="footer-col-title">Direct Contact</h4>
+        <p class="subscribe-note">Have questions? Email us directly at: info@suy.co.il</p>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p class="copyright">&copy; 2026 SUY Marketing Agency. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script for interactions -->
+  <script src="script.js"></script>
+</body>
+</html>
